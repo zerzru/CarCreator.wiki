@@ -46,6 +46,15 @@ _![](https://lh3.googleusercontent.com/VPGBCFUuDEhmmEoeXUaIY1GdYaq-eSVlREoTaL7i6
 
 After this message, you must enter from run_cc_v001_en import [function name]. It  disadvantage and advantage CarCreator.
 
+## Logotype
+
+![](https://photos.app.goo.gl/vegSDeIGKxRRHn7i2)
+
+Above you can see the logo of the project CarCreator. It uses the following characters:
+Car - you create them
+Wrench - you are a mechanic
+Yellow/Blue - Python logo colors, the project's acceptance to this language
+
 > ©Not all games have to be with GUI - slogan CarCreator
 
 > ©Elisey Sharov
