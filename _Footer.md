@@ -1,10 +1,6 @@
 ## Links:
-GitHub profile: https://www.github.com/ZerZru/
-
-Repository: https://www.github.com/ZerZru/CarCreator/
-
-Documentation: https://github.com/ZerZru/CarCreator/wiki/Documentation
-
-Home: https://github.com/ZerZru/CarCreator/wiki/
-
-Site: http://www.scgofficial.esy.es/GitHub/
+GitHub profile: https://www.github.com/ZerZru/ <br>
+Repository: https://www.github.com/ZerZru/CarCreator/ <br>
+Documentation: https://github.com/ZerZru/CarCreator/wiki/Documentation <br>
+Home: https://github.com/ZerZru/CarCreator/wiki/ <br>
+Site: http://www.scgofficial.esy.es/GitHub/ <br>
