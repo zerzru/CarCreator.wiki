@@ -33,6 +33,10 @@ And all you have to do is import the function you need:
 from run_cc_v001_en import <package name> (English)
 from run_cc_v001_ru import <package name> (Russian)
 ```
+After, just write
+```python
+<package name>()
+```
 You can import a function at any time. If you forget something or want to know, the ghelp() function will always help you.
 
 ## If you have a problem
