@@ -3,7 +3,7 @@ Welcome to the CarCreator wiki!
 _I think, it how Wikipedia.org, or not?_
 
 ## Description
-The project "CarCreator" was conceived as a game that will help people learn the language Python. It is a true story part. educational program SCG Education, and related to the lesson "Classes". But the structure of the program became too complicated, and she had to rewrite. As a result, it turned out that it became unsuitable for training and was temporarily suspended. I found it and decided to remake into a full-fledged Tycoon game.
+The project "CarCreator" was conceived as a game that will help people learn the language Python. It is a true story part. educational program SCG Education, and related to the lesson "Classes". But the structure of the program became too complicated, and she had to rewrite. As a result, it turned out that it became unsuitable for training and was temporarily suspended. I found it and decided to remake into a full-fledged Tycoon Game.
 
 ## Language
 The game is created in Python and currently has no technical support. To play the game it is recommended to use Windows, Unix or MacOS and interpreter versions not lower than 3.6. At this moment game supports 2 languages: english and russian
@@ -16,7 +16,7 @@ CarCreator problems? I do not know yet about all and I think that quite a lot, b
 
 _Installation_
 
-To install the game you need to either download all the files from the repository or install them via Git. This is not very convenient.
+To install the game you need to either download all the files from the repository. This is not very convenient.
 
 _GUI_
 
@@ -33,6 +33,7 @@ That is all problems that I would like to describe. As you understand the issues
 To install the game, you have 2 ways: Download all files from the repository on GitHub To install via Git:
 
 `pip install CarCreator`
+But this don't avialable.
 
 After that, you will need to write a few lines of code in the Python console itself:
 
