@@ -6,22 +6,22 @@ CarCreator is a console game written in Python. All you need is to install the g
 ```git
 pip install CarCreator
 ```
-is not yet available, so you will have to download the files manually. Soon on site http://www.scgofficial.esy.es/GitHub/ I'll add an archive with the game to make your life easier.
+Is not yet available, so you will have to download the files manually. Soon on site http://www.scgofficial.esy.es/GitHub/ I'll add an archive with the game to make your life easier.
 
-After downloading the files, you need to move(or copy) to the root directory of the Python interpreter. This is usually ./ Local/Programs/Python / Python-[version]/
+After downloading the files, you need to move(or copy) to the root directory of the Python interpreter. This is usually ./Local/Programs/Python/Python-[version]/
 
 After you need to run conosle and write 3 lines of code:
 
 If you want to play the English version:
 ```python
 import run_cc_v001_en
-from ghelp import run_cc_v001_en
-gehlp()
+from run_cc_v001_en import ghelp
+ghelp()
 ```
 And if you want to play the Russian version:
 ```python
 import run_cc_v001_ru
-from ghelp import run_cc_v001_ru
+from run_cc_v001_ru import ghelp
 ghelp()
 ```
 After these actions, you should see a window:
