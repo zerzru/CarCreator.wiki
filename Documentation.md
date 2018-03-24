@@ -35,4 +35,10 @@ from run_cc_v001_ru import <package name> (Russian)
 ```
 You can import a function at any time. If you forget something or want to know, the ghelp() function will always help you.
 
+## If you have a problem
+
+My game is broken? Stupid developers do nothing, although you called the support() function, opened the question.txt and sent the text out of it to mail? Perhaps you did something wrong or the letter is not yet reached.
+
+I took care of it in the log file as log.txt indicated only the important information. I think there might be a solution to your problem.
+
 This page will be gradually updated, so periodically visit it. Thanks.
