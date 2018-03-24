@@ -39,7 +39,7 @@ After that, you will need to write a few lines of code in the Python console its
 
 `python import run_cc_v001_en`
 
-`from run_cc_v001_en import ghelp()`
+`from run_cc_v001_en import ghelp`
 
 After installation you should get it
 
