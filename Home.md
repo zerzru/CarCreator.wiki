@@ -48,7 +48,7 @@ After this message, you must enter from run_cc_v001_en import [function name]. I
 
 ## Logotype
 
-![](https://photos.app.goo.gl/vegSDeIGKxRRHn7i2)
+https://photos.app.goo.gl/vegSDeIGKxRRHn7i2
 
 Above you can see the logo of the project CarCreator. It uses the following characters:
 Car - you create them
