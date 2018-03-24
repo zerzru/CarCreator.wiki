@@ -25,7 +25,9 @@ from run_cc_v001_ru import ghelp
 ghelp()
 ```
 After these actions, you should see a window:
-![](https://www.dropbox.com/s/cpnknntgswm0wuj/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA123.PNG?dl=0)
+
+https://www.dropbox.com/s/cpnknntgswm0wuj/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA123.PNG?dl=0
+
 And all you have to do is import the function you need:
 ```python
 from run_cc_v001_en import <package name> (English)
