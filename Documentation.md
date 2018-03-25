@@ -26,7 +26,7 @@ ghelp()
 ```
 After these actions, you should see a window:
 
-https://www.dropbox.com/s/cpnknntgswm0wuj/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA123.PNG?dl=0
+![ghelp_function](https://github.com/ZerZru/CarCreator/blob/master/Images/ghelp_function.jpg)
 
 And all you have to do is import the function you need:
 ```python
