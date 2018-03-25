@@ -39,6 +39,12 @@ After, just write
 ```
 You can import a function at any time. If you forget something or want to know, the ghelp() function will always help you.
 
+## Video
+
+Especially for you, I recorded a video to demonstrate how to use the game. Also, this video can be used if you do not understand the documentation how to play CarCreator
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/WD1tTx2zCU8" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
 ## If you have a problem
 
 My game is broken? Stupid developers do nothing, although you called the support() function, opened the question.txt and sent the text out of it to mail? Perhaps you did something wrong or the letter is not yet reached.
