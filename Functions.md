@@ -2,8 +2,22 @@
 
 ## Navigation
 
-<a href="#virus">Virus()</a>
+<a href="#ghelp">ghelp()</a>
+<a href="#how_get_a_money">how_get_a_money()</a>
+<a href="#new_car">new_car()</a>
+<a href="#details">details()</a>
+<a href="#works">works()</a>
+<a href="#gquit">gquit()</a>
+<a href="#how_create_a_auto">how_create_a_auto()</a>
+<a href="#mail">mail()</a>
+<a href="#competitors">competitors()</a>
+<a href="#virus">virus()</a>
+<a href="#support">support()</a>
+<a href="#save">save()</a>
+<a href="#clear">clear()</a>
+<a href="#money_help">money_help()</a>
 
+<a name="ghelp"></a>
 ## function ghelp()
 
 The ghelp() function is a standard basic function, without which you will not be able to control the game. During installation, you may have noticed the following line:
@@ -16,6 +30,7 @@ ghelp()
 This line imports the function ghelp, so you'll be able to use it.
 In this function lists all available functions in the game. Also in the game there can be test functions, but they are not specified, because they can break the game or lead the user to a dead end.
 
+<a name="how_get_a_money"></a>
 ## function how_get_a_money()
 
 In this function indicates the means of income. To import a function, write:
@@ -24,6 +39,7 @@ from run_cc_[version]_[en or ru] import how_get_a_money
 how_get_a_money()
 ```
 
+<a href="new_car"></a>
 ## function new_car()
 
 ```python
@@ -57,6 +73,7 @@ new_car()
 ```
 Good luck!
 
+<a name="details"></a>
 ## function details()
 ```python
 from run_cc_[version]_[en or ru] import details
@@ -65,6 +82,7 @@ details()
 This function lists all available parts for the version you have installed.
 ![details](https://github.com/ZerZru/CarCreator/blob/master/Images/details.PNG)
 
+<a name="works"></a>
 ## function works()
 ```python
 from run_cc_[version]_[en or ru] import works
@@ -77,6 +95,7 @@ After entering this function, you will be asked to enter the number of the job y
 
 After selecting you will write the time to perform this work and will be forced to wait. After the end of the work you will be transferred to the account the amount specified in the announcement. Time to perform the work depends on its complexity.
 
+<a name="gquit"></a>
 ## function gquit
 ```python
 from run_cc_[version]_[en or ru] import gquit
@@ -84,6 +103,7 @@ gquit()
 ```
 This function has only one task: write the save to the directory and exit the game. It is recommended to use it only after the release of the first car. After to save and exit, nothing is needed.
 
+<a name="how_create_a_auto"></a>
 ## function how_create_a_auto
 
 ```python
@@ -93,6 +113,7 @@ how_create_a_auto()
 
 This function describes in detail how to create cars.
 
+<a name="mail"></a>
 ## function mail()
 ```python
 from run_cc_[version]_[en or ru] import mail
@@ -105,6 +126,7 @@ The mail () function will show you the mail if you have one:
 
 Write to us and we will reply to you as soon as possible.
 
+<a name="competitors"></a>
 ## function competitors()
 ```python
 from run_cc_[version]_[en or ru] import competitors
@@ -133,6 +155,7 @@ After entering the competitor will write to you, which may cost you a cracking a
 
 After trying automatic hacking, if you manage to get to the server, you will be prompted to write your password on the server. You can either find it or install DLC_HackServer, which is still in beta mode. <br> After logging on to the server and able to get the data your hacking can detect and deduct the penalty that was specified in 1 podverganie. If the server fails to get there, a hacking attempt can still be detected. Here is here you luck and will need on all 100%
 
+<a name="support"></a>
 ## function support()
 ```python
 from run_cc_[version]_[en or ru] import support
@@ -147,6 +170,7 @@ Before you can use the support() function, you should know where to send your qu
 
 If you send us an email scg-publicmail@yandex.ru all these 3 files, we will be able to answer you as quickly as possible and release a patch. Thank you for using this function.
 
+<a name="save"></a>
 ## function save()
 ```python
 from run_cc_[version]_[en or ru] import save
@@ -155,6 +179,7 @@ save()
 
 This function simply saves all your progress. Unlike the gquit() function, the game does not close after saving the data.
 
+<a name="clear"></a>
 ## function clear()
 ```python
 from run_cc_[version]_[en or ru] import clear
@@ -164,6 +189,7 @@ clear()
 This function clear your saved data, if you want start a new game. After run function, you will see confirmation of deleting the save. If you try to delete a missing save, you will see an error indicating that the file is already missing.
 ![remove_progress](https://github.com/ZerZru/CarCreator/blob/master/Images/clear.PNG)
 
+<a name="money_help"></a>
 ## function money_help
 ```python
 from run_cc_[version]_[en or ru] import money_help
