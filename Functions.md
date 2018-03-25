@@ -1,5 +1,9 @@
 # Welcome to wiki: Functions!
 
+## Navigation
+
+<a href="#virus">Virus()</a>
+
 ## function ghelp()
 
 The ghelp() function is a standard basic function, without which you will not be able to control the game. During installation, you may have noticed the following line:
@@ -108,6 +112,7 @@ competitors()
 ```
 This feature will tell you who your competitors are and how they affect your company economically.
 
+<a name="virus"></a>
 ## function virus()
 ```python
 from run_cc_[version]_[en or ru] import virus
