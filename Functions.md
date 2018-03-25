@@ -1,7 +1,7 @@
 # Welcome to wiki: Functions!
 
 ## Navigation
-
+<h3>
 <a href="#ghelp">ghelp()</a>
 <a href="#how_get_a_money">how_get_a_money()</a>
 <a href="#new_car">new_car()</a>
@@ -16,6 +16,7 @@
 <a href="#save">save()</a>
 <a href="#clear">clear()</a>
 <a href="#money_help">money_help()</a>
+</h3>
 
 <a name="ghelp"></a>
 ## function ghelp()
