@@ -43,13 +43,13 @@ After that, you will need to write a few lines of code in the Python console its
 
 After installation you should get it
 
-https://lh3.googleusercontent.com/VPGBCFUuDEhmmEoeXUaIY1GdYaq-eSVlREoTaL7i6SNh5RFJ3M_i0n5TKPg6Gk1zvvCBGdwQqbh5wfaWDtRBFDx7b2I5QliVyuGpDlQAJLrpMuaGqn6ClRT52d3txtMKcqjD48PwrQhMxXQpfmDJV_8kFgK210Ax5Kf357-s7cvTtNA3h-Nh_iqUSEpFodowDCDrzC76vwt4yLrdsQWT9uk4DinR4CEHipjbTC7qLsazmO9jIABivEGeCL7xj2-JZ9Hwmw3T8GN3_ci-FpYtpJOOxo3wOXhJG_uYhbA9P8le52sqUUU2dm270-MHY8oWptyul3SkHd7ZeJXcY7BNnfiEKhZ7WTOW0Ju9N4wvQaLAhicVvveoudJoWz1Czkc0ZiAk-ymDqUFm_J1-poiIX0K6an0NqX_D_OI1CIZGyfklFz5oIr_f5BG747Em6yvugjrcTX_cUUEYxs4hNDQZzP_ClGPQwlp76tUtpG_YJPdyk0JMGi_U9BnZMWQ3IHyhUeuQiN21slRGA_6AomzZmXfQLEy_Bys-NFhLy1rD1mpugww1Fdcess3W5XpqRxluL8-GHhMU0kD22MOyXcrU6f-hyZ4DMylPyB3Olt0=w643-h227-no
+![ghelp_function](https://github.com/ZerZru/CarCreator/blob/master/Images/ghelp_function.jpg)
 
 After this message, you must enter from run_cc_v001_en import [function name]. It  disadvantage and advantage CarCreator.
 
 ## Logotype
 
-![logotype](https://github.com/ZerZru/CarCreator/Images/blob/master/carcreator_logo.jpg)
+![logotype](https://github.com/ZerZru/CarCreator/blob/master/Images/carcreator_logo.jpg)
 
 Above you can see the logo of the project CarCreator. It uses the following characters:
 Car - you create them
