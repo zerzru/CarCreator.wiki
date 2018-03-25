@@ -149,7 +149,7 @@ Peculiar properties:
 * possibility of automatic and manual hacking
 * get classified information inside the company and destroy it
 
-After calling the function, you will be prompted to write the name of the company you want to hack:
+After calling the function, you will be prompted to write the name of the company you want to hack: <br>
 ![virus](https://github.com/ZerZru/CarCreator/blob/master/Images/start_virus.PNG)
 
 After entering the competitor will write to you, which may cost you a cracking attempt and the confirmation of hacking. Will you get a fine or not? Will you be able to hack the server? No one knows for sure.
