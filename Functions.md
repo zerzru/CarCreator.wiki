@@ -1,4 +1,5 @@
 # Welcome to wiki: Functions!
+# Warning! Most functions will be add to the game after update! At this moment you have ghelp(), how_get_a_money(), new_car(), details(), works(), gquit(), how_create_a_auto(), mail() and support()
 
 ## Navigation
 <h3>
@@ -15,7 +16,7 @@
 <a href="#support">support()</a>
 <a href="#save">save()</a>
 <a href="#clear">clear()</a>
-<a href="#money_help">money_help()</a>
+<!-- <a href="#money_help">money_help()</a> -->
 </h3>
 
 <a name="ghelp"></a>
@@ -189,7 +190,7 @@ clear()
 
 This function clear your saved data, if you want start a new game. After run function, you will see confirmation of deleting the save. If you try to delete a missing save, you will see an error indicating that the file is already missing.
 ![remove_progress](https://github.com/ZerZru/CarCreator/blob/master/Images/clear.PNG)
-
+<!--
 <a name="money_help"></a>
 ## function money_help
 ```python
@@ -197,3 +198,4 @@ from run_cc_[version]_[en or ru] import money_help
 money_help()
 ```
 Me are not comfortable describing donations, so if you want to read about them, install the game, import and run this function. Thanks.
+-->
