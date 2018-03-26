@@ -155,7 +155,7 @@ After calling the function, you will be prompted to write the name of the compan
 
 After entering the competitor will write to you, which may cost you a cracking attempt and the confirmation of hacking. Will you get a fine or not? Will you be able to hack the server? No one knows for sure.
 
-After trying automatic hacking, if you manage to get to the server, you will be prompted to write your password on the server. You can either find it or install DLC_HackServer, which is still in beta mode. <br> After logging on to the server and able to get the data your hacking can detect and deduct the penalty that was specified in 1 podverganie. If the server fails to get there, a hacking attempt can still be detected. Here is here you luck and will need on all 100%
+After trying automatic hacking, if you manage to get to the server, you will be prompted to write server password. You can either find it or install DLC_HackServer, which is still in beta mode. <br> After logging on to the server and able to get the data your hacking can detect and deduct the penalty that was specified in 1 podverganie. If the server fails to get there, a hacking attempt can still be detected. Here is here you luck and will need on all 100%
 
 <a name="support"></a>
 ## function support()
