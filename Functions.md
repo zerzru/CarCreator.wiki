@@ -1,5 +1,4 @@
 # Welcome to wiki: Functions!
-# Warning! Most functions will be add to the game after update! At this moment you have ghelp(), how_get_a_money(), new_car(), details(), works(), gquit(), how_create_a_auto(), mail() and support()
 
 ## Navigation
 <h3>
