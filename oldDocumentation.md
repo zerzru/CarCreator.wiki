@@ -58,4 +58,8 @@ If you want select another version of game, just change branch. <br>
 ![select_version](https://github.com/ZerZru/CarCreator/blob/master/Images/select_version.gif) <br>
 Profit!
 
+## Functions
+
+If you want to learn more about the functions, visit the Functions page or use this link: https://github.com/ZerZru/CarCreator/wiki/Functions/ 
+
 This page will be gradually updated, so periodically visit it. Thanks.
