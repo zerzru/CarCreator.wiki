@@ -23,6 +23,8 @@ After running game, just select a version:
 
 And just write function name. Without ()!
 
+Also you can use EXE-file for play CarCreator!
+
 ## Video
 
 Especially for you, I recorded a video to demonstrate how to use the game. Also, this video can be used if you do not understand the documentation how to play CarCreator
@@ -35,7 +37,9 @@ My game is broken? Stupid developers do nothing, although you called the support
 
 I took care of it in the log file as log.txt indicated only the important information. I think there might be a solution to your problem.
 
-Coming soon tech support add for site.
+Just write support and describe your problem. After send to our mail (scg-publicmail@yandex.ru) log.txt, screenshot of the error and file question.txt. Thanks!
+
+Coming soon tech support added for site.
 
 ## Change game version
 
