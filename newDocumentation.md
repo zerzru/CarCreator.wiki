@@ -7,11 +7,9 @@ CarCreator is a console game written in Python. All you need is to install the g
 ```git
 pip install CarCreator
 ```
-Is not yet available, so you will have to download the files manually. Soon on site http://www.scgofficial.esy.es/CarCreator/ I'll add an archive with the game to make your life easier.
+Is not yet available, so you will have to download the files manually. On site http://www.scgofficial.esy.es/CarCreator/ I add an archive with the game to make your life easier.
 
-After downloading the files, you need to move(or copy) to the root directory of the Python interpreter. This is usually ./Local/Programs/Python/Python-[version]/
-
-no more lines of code! Almost...:
+No more lines of code! Almost...:
 
 ```python
 import carcreator
