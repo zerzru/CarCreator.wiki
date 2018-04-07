@@ -46,7 +46,7 @@ Input function: how_get_a_money
 Input function: new_car
 ```
 
-This feature contains 50% of the game. When calling the new_car() function, you will be prompted to give the name of your workshop. If you have already saved your progress, you do not need to re-enter the name for the workshop.
+This functions contains 50% of the game. When calling the new_car() function, you will be prompted to give the name of your workshop. If you have already saved your progress, you do not need to re-enter the name for the workshop.
 
 After that, you will be asked to give the name for the car model, number and ID. This is done to create your collection of released cars. You can view them in the cars.txt
 
@@ -56,7 +56,7 @@ File cars.txt:
 Car passport: <br>
 ![name_num_id_car](https://github.com/ZerZru/CarCreator/blob/master/Images/name_id_car.PNG)
 
-Then you need to insert the details for your car. In version 0.0.1 you will need to enter the engine, salon and wheels.
+Then you need to insert the details for your car.
 
 ![e_s_w_car](https://github.com/ZerZru/CarCreator/blob/master/Images/e_s_w_car.PNG)
 
@@ -125,7 +125,7 @@ Write to us and we will reply to you as soon as possible.
 ```python
 Input function: competitors
 ```
-This feature will tell you who your competitors are and how they affect your company economically.
+This function will tell you who your competitors are and how they affect your company economically.
 
 <a name="virus"></a>
 ## function virus
@@ -164,8 +164,7 @@ If you send us an email scg-publicmail@yandex.ru all these 3 files, we will be a
 <a name="save"></a>
 ## function save()
 ```python
-from run_cc_[version]_[en or ru] import save
-save()
+Input function: save
 ```
 
 This function simply saves all your progress. Unlike the gquit() function, the game does not close after saving the data.
