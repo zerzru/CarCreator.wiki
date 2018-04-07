@@ -6,7 +6,7 @@ _I think, it how Wikipedia.org, or not?_
 The project "CarCreator" was conceived as a game that will help people learn the language Python. It is a true story part. educational program SCG Education, and related to the lesson "Classes". But the structure of the program became too complicated, and she had to rewrite. As a result, it turned out that it became unsuitable for training and was temporarily suspended. I found it and decided to remake into a full-fledged Tycoon Game.
 
 ## Language
-The game is created in Python and currently has no technical support. To play the game it is recommended to use Windows, Unix or MacOS and interpreter versions not lower than 3.6. At this moment game supports 2 languages: english and russian
+The game is created in Python3. To play the game it is recommended to use Windows, Unix or MacOS and interpreter versions not lower than 3.6. At this moment game supports 2 languages: english and russian
 
 ## Staff
 Only one person works on the game, so its development can take a long time. Believe me, I work every day on days, just mostly it's thinking work, not software.
