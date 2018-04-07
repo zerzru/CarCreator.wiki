@@ -30,16 +30,10 @@ That is all problems that I would like to describe. As you understand the issues
 
 ## Installation
 
-To install the game, you have 2 ways: Download all files from the repository on GitHub To install via Git:
+To install the game, you have 2 ways: Download all files from the repository on GitHub or official site. Also you can download EXE-file from off site:
 
-`pip install CarCreator`
-But this don't avialable.
-
-After that, you will need to write a few lines of code in the Python console itself:
-
-`python import run_cc_v001_en`
-
-`from run_cc_v001_en import ghelp`
+For console version:
+`python import carcreator`
 
 After installation you should get it
 
